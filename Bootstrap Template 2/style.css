@@ -1,0 +1,53 @@
+html {
+  scroll-behavior: smooth;
+}
+
+#hero {
+  position: relative;
+  overflow: hidden;
+  background-color: #343a40;
+}
+
+#hero .custom-img {
+  transition: transform 0.3s ease-in-out;
+}
+
+#hero .text-center {
+  transition: transform 0.3s ease-in-out;
+}
+
+#hero:hover .custom-img {
+  transform: scale(1.1);
+}
+
+#hero:hover .text-center {
+  transform: translateX(10px);
+}
+
+body {
+  font-family: 'Poppins', sans-serif;
+}
+.navbar-custom{
+  color: #FFC107;
+}
+.custom-hero{
+  background-color: #343a40; 
+  height: 60vh;
+}
+.custom-img{
+  width: 200px;
+  height: 200px;
+  object-fit: cover;
+          
+}
+.btn-custom{
+  background-color: #FFC107;
+}
+.btn-custom:hover{
+  background-color: palevioletred;
+}
+.custom-project:hover {
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.1);
+  transform: translateY(-5px);
+  transition: all 0.3s ease-in-out;
+}
